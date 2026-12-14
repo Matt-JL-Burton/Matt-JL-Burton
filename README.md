@@ -12,7 +12,6 @@
 const matt = {
   now:      "Serac Technologies: better data & tech for the planning and building industry",
   research: "How data formats affect LLM hallucination rates in small models (for SWE)",
-  stack:    ["TypeScript", "Python", "Java", "C++", "Scala", "SQL"],
   openTo:   "new & exciting projects",
 };
 ```
@@ -20,10 +19,6 @@ const matt = {
 ### `> research`
 
 <img src="assets/research.svg" width="100%" alt="Dissertation: How data formats affect LLM hallucination rates in small models, for applications within software engineering">
-
-### `> stack`
-
-<img src="assets/stack.svg" width="100%" alt="TypeScript, Python, Java, C++, Scala, JavaScript, SQL, HTML, CSS">
 
 <br>
 
